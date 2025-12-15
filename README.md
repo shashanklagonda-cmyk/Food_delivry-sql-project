@@ -265,7 +265,9 @@ insert into order_items values(501, 401, 301, 2, 160),
 
 
 
+ # 🧾 Conclusion
 
+The Food Delivery Database Management System successfully demonstrates how a real-world food delivery platform can be modeled using a relational database. By dividing the system into well-structured tables such as customers, restaurants, menu_items, orders, and order_items, the project ensures proper data organization, reduced redundancy, and strong data integrity through primary and foreign keys.
 
 
 
